@@ -54,6 +54,17 @@ html[data-industry="3"] .hero-figure { background: color-mix(in oklch, var(--acc
 .checklist { max-height: 143px; overflow: auto; padding: 7px 10px; border: 1px solid var(--line); background: var(--bg); margin: 12px 0; }
 .checklist label { display: flex; align-items: center; gap: 7px; padding: 2px 0; font-size: 13px; }
 .result-stack { display: grid; gap: 19px; }
+.mic-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin: 14px 0 4px; }
+.soundcheck h3 { margin-top: 18px; }
+.timeline { list-style: none; padding: 0; margin: 10px 0 0; display: grid; gap: 6px; }
+.timeline li { display: flex; gap: 12px; align-items: baseline; padding: 8px 12px; background: var(--bg); border: 1px solid var(--line); font-size: 14px; }
+.timeline li.next { border-left: 4px solid var(--accent); padding-left: 9px; background: var(--panel-strong); }
+.timeline .time { font: 600 13px var(--code); color: var(--accent); white-space: nowrap; }
+.seat-check-list { list-style: none; padding: 0; margin: 10px 0 0; display: grid; gap: 6px; }
+.seat-check-list > li { display: flex; justify-content: space-between; align-items: baseline; gap: 8px 16px; flex-wrap: wrap; padding: 8px 12px; border: 1px solid var(--line); font-size: 14px; }
+.seat-check-list .skip { display: inline-flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.seat-check-list .reason { color: var(--warn); }
+.request-log { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 4px; color: var(--muted); font-size: 13px; }
 .run-list { display: grid; gap: 8px; }
 .run-choice { text-align: left; display: grid; gap: 3px; padding: 10px 12px; background: var(--bg); border: 1px solid var(--line); color: var(--fg); }
 .run-choice[aria-pressed=true] { border-left: 4px solid var(--accent); padding-left: 9px; background: var(--panel-strong); }

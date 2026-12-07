@@ -62,6 +62,7 @@ src/                         浏览器端应用
     records.ts               「座位听点记录」的录入字段与初始样例
     controls.ts              「到达差推演」的参数与对比方案
     analysis.ts              按两声源路径与设备延迟差计算听区对齐误差
+    soundcheck.ts            开场前试听排程的座位、走场时间与排程算法
   pages/                     路由页面
     Overview.vue             「听区定位图」的示例图与当前进度
     Records.vue              「座位听点记录」的维护、检索和分组筛选
@@ -76,6 +77,7 @@ src/                         浏览器端应用
     ResultPanel.vue          组织计算结论、指标、图表与逐项发现
     ScenarioPicker.vue       切换业务预设
     SectionHead.vue          统一页面标题与操作区
+    SoundCheckPanel.vue      话筒领用、中断恢复与试听顺序面板
   core/                      共享数据模型与本地工作流
     types.ts                 录入记录、计算结果、快照和身份类型
     workspace.ts             项目信息、路由路径、角色权限与数字显示

@@ -1,4 +1,5 @@
 import { meta } from './workspace'
+import { freshSoundCheck } from '../domain/soundcheck'
 import type { State } from './types'
 
 const key = meta.slug + ':workspace:v1'
@@ -8,6 +9,10 @@ export function readState(): State | undefined {
     const data = JSON.parse(localStorage.getItem(key) ?? 'null')
     if (!data || !Array.isArray(data.items) || !Array.isArray(data.runs) || !Array.isArray(data.handoffs)) return
     if (!['operator', 'reviewer', 'reader'].includes(data.role)) return
+    const sc = data.soundcheck
+    if (!sc || !Array.isArray(sc.done) || !Array.isArray(sc.requests) || typeof sc.elapsed !== 'number') {
+      data.soundcheck = freshSoundCheck()
+    }
     return data
   } catch {
     return undefined
